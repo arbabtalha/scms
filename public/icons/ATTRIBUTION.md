@@ -1,0 +1,1 @@
+The SVG icons in this directory are from Bootstrap Icons, Copyright (c) 2019–2024 The Bootstrap Authors, MIT licensed. See LICENSE-BootstrapIcons.txt. Selected assets are included locally; the full icon archive is not part of this application.
